@@ -54,19 +54,6 @@ A full-stack web application designed to digitalize internal healthcare workflow
 
 **Status:** Functional prototype undergoing security review, data integrity improvements, and regression testing.
 
-### AMAAS – Appointment Management System
-
-A web-based appointment management application designed to simplify scheduling and daily business operations.
-
-**Key features:**
-
-- Appointment creation and management
-- Booking conflict detection
-- User authentication and access management
-- Responsive desktop and mobile interface
-- Centralized scheduling and data management
-
-**Stack:** Google Apps Script, JavaScript, HTML, CSS, Google Sheets.
 
 ### ELION – Product Website
 
