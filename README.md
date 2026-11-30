@@ -55,13 +55,13 @@ A full-stack web application designed to digitalize internal healthcare workflow
 **Status:** Functional prototype undergoing security review, data integrity improvements, and regression testing.
 
 
-### ELION – Product Website
+### ELION – Product Website (In Development)
 
-A responsive commercial website presenting an automated footwear protection system, with interactive product presentation and mobile-friendly navigation.
+A responsive commercial website currently under development, presenting an automated footwear protection system with interactive product visualization and mobile-friendly navigation.
 
 **Stack:** HTML, CSS, JavaScript, GitHub Pages.
 
-[View live website](https://filipmilicevic9.github.io/elio/)
+[View live preview](https://filipmilicevic9.github.io/elion-novi/)
 
 ## Education
 
